@@ -13,7 +13,7 @@ TurnRate(200)
 StraightAcceleration(176)
 
 TurnLeft(2)
-MoveForward(252)
+MoveForward(247)
 MoveBackward(45)
 MoveForward(30)
 SetSpeed(150)
